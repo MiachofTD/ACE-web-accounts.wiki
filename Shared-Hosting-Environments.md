@@ -4,4 +4,5 @@
 1. Set the environment variable `APP_SHARED_HOSTING` to true. Default is currently false.
 2. Rename the `server.php` file in the root directory of the application to `index.php`
 3. Copy the `.htaccess` file out of the public directory and paste it into the root directory of the application.
-4. Add the following line to the `.htaccess` file in the root directory: `RewriteRule ^([^/]+)/public/?(.*)$ /$1/$2 [R=301,L]`
+4. Add the following line to the `.htaccess` file in the root directory: 
+> `RewriteRule ^([^/]+)/public/?(.*)$ /$1/$2 [R=301,L]`
